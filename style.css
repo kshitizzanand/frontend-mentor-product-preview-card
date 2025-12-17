@@ -1,0 +1,141 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --green-500: hsl(158, 36%, 37%);
+    --green-700: hsl(158, 42%, 18%);
+
+    --black: hsl(212, 21%, 14%);
+    --grey: hsl(228, 12%, 48%);
+    --cream: hsl(30, 38%, 92%);
+    --white: hsl(0, 0%, 100%);
+
+    --fs-body: 14px;
+
+    --fw-regular: 500;
+    --fw-bold: 700;
+
+    --ff-body: "Montserrat", sans-serif;
+    --ff-heading: "Fraunces", serif;
+}
+
+body {
+    margin:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--cream);
+    font-family: var(--ff-body);
+    color: var(--black);
+}
+
+main{
+    padding: 5rem 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 24rem;
+}
+
+article {
+    max-width: 92%;
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+article img {
+    display: block;
+    width:100%;
+}
+
+.content {
+    padding: 1.8rem;
+    margin:0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.3rem;
+}
+
+.content .heading-tag {
+    font-size:0.75rem;
+    letter-spacing: 0.4rem;
+    color: var(--grey);
+}
+
+.content .title {
+    font-family: var(--ff-heading);
+    font-size: 2rem;
+    margin:0;
+    font-weight: var(--fw-bold);
+}
+
+.content .description {
+    font-size: var(--fs-body);
+    margin:0;
+    color:var(--grey);
+    line-height: 1.5rem;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.55rem 0;
+}
+
+.price .new-price {
+    font-family: var(--ff-heading);
+    color: var(--green-500);
+    font-size: 2rem;
+}
+
+.price .old-price {
+    color: var(--grey);
+    font-size: 0.8rem;
+}
+
+.submit-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--green-500);
+    border-radius: 5px;
+    font-family: inherit;
+    outline: none;
+    border:none;
+    appearance: none;
+}
+
+.submit-button img {
+    width: 1rem;
+}
+
+.submit-button span{
+    padding: 1rem 0;
+    color:var(--white);
+    font-weight: var(--fw-bold);
+}
+
+.submit-button:hover{
+    background-color: var(--green-700);
+    cursor: pointer;
+}
+
+.submit-button:focus-visible{
+    box-shadow: 0 0 0 2px rgb(0, 0, 0);
+}
+
+@media (min-width:48rem){
+    main{
+        max-width: 45rem;
+    }
+
+    article{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
